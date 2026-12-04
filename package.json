@@ -1,0 +1,6 @@
+{
+  "name": "night-flow-sandbox",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
